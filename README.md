@@ -10,6 +10,7 @@
   <a href="https://arxiv.org/abs/2611.08286"><img src="https://img.shields.io/badge/Paper-032D60?style=for-the-badge" alt="Paper"></a>
   <a href="https://interactive-visual-gym.salesforceairesearch.com/#evaluation"><img src="https://img.shields.io/badge/Demos-0B827C?style=for-the-badge" alt="Interaction demos"></a>
   <a href="https://interactive-visual-gym.salesforceairesearch.com/#leaderboard-section"><img src="https://img.shields.io/badge/IVG--Bench_Leaderboard-0176D3?style=for-the-badge" alt="IVG-Bench leaderboard"></a>
+  <a href="https://huggingface.co/datasets/michaelzch001/IVG-Bench"><img src="https://img.shields.io/badge/Hugging_Face-IVG--Bench-FFD21E?style=for-the-badge" alt="IVG-Bench on Hugging Face"></a>
 </p>
 <p align="center">
   <a href="https://arxiv.org/abs/2611.08286"><img src="https://img.shields.io/badge/arXiv-2611.08286-b31b1b?style=for-the-badge" alt="arXiv: 2611.08286"></a>
@@ -100,7 +101,7 @@ Each engine is independently installable. The shared workflow is **inspect cases
 | **Fixed timing** · main comparison | Fixed two-tick delay: `--latency 2` | Fixed zero-tick action–response setting |
 | **Measured latency** · latency comparison | Measured inference delay: `--latency measured` | Same fixed setting |
 
-See the [complete run commands](docs/evaluating_assistants.md#response-timing), [benchmark protocol](docs/benchmark_protocol.md), and [metric definitions](docs/metrics.md). Published results are available in the [paper](https://arxiv.org/abs/2611.08286) and on the [project leaderboard](https://interactive-visual-gym.salesforceairesearch.com/#leaderboard-section).
+See the [complete run commands](docs/evaluating_assistants.md#response-timing), [benchmark protocol](docs/benchmark_protocol.md), and [metric definitions](docs/metrics.md). Published results are available in the [paper](https://arxiv.org/abs/2611.08286) and on the [project leaderboard](https://interactive-visual-gym.salesforceairesearch.com/#leaderboard-section). IVG-Bench is also hosted on Hugging Face: the [dataset](https://huggingface.co/datasets/michaelzch001/IVG-Bench), an [interactive demo](https://huggingface.co/spaces/michaelzch001/ivg-demo), and a [leaderboard Space](https://huggingface.co/spaces/michaelzch001/ivg-bench-leaderboard).
 
 ## Submit via pull request
 
