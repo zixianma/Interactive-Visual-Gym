@@ -124,6 +124,7 @@ PR validation checks the submitted records automatically. Maintainers then grade
 | [Benchmark protocol](docs/benchmark_protocol.md) | Cases, personas, repeated runs, and configuration |
 | [Metrics](docs/metrics.md) | Engine-derived scores and model-judged interaction quality |
 | [Submitting results](docs/submissions.md) | Trajectory packaging, official scoring, and inference-code audit |
+| [Interact RL](rl/README.md) | CookSim and ScreenSim assistant rollouts and optional Slime training hooks |
 | [Development](docs/developing.md) | Repository structure, tests, and compatibility checks |
 | [Validation](docs/validation.md) · [Release notes](docs/release_notes.md) | Validation checks, limitations, and configuration differences |
 

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ivg-interact-rl"
+version = "0.1.0"
+description = "Assistant rollout environments and optional Slime hooks for Interactive Visual Gym"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.5", "pillow>=10"]
+
+[tool.setuptools.packages.find]
+include = ["interact_env*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Resolve the engine packages before the checkout directories of the same name.
+pythonpath = ["../screensim", "../cooksim"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
