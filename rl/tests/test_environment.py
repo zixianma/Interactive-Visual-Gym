@@ -70,3 +70,27 @@ def test_shared_runtime_is_not_cooking_specific(tmp_path, fixture_adapter):
         assert env.process.returncode == 0
 
     asyncio.run(run())
+
+
+@pytest.mark.parametrize("failure", ["cancel", "worker_error", "timeout"])
+def test_failed_episode_reaps_worker_and_rejects_replay(fixture_adapter, tmp_path, failure):
+    async def run():
+        env = Environment(EpisodeSpec("fixture", "task"), tmp_path)
+        if failure == "timeout":
+            env.timeout = 0.000001
+            with pytest.raises(TimeoutError, match="worker.log"):
+                await env.reset()
+        else:
+            msg = await env.reset()
+            if failure == "cancel":
+                await env.close()
+            else:
+                with pytest.raises(RuntimeError, match="native worker failed"):
+                    await env.step(Action(msg.episode_id, msg.decision_id, "invalid fixture response"))
+        assert env.process.returncode is not None
+        assert env.pending is None
+        with pytest.raises(ValueError, match="pending"):
+            await env.step(Action(env.episode_id, 0, "arbitrary non-JSON speech"))
+        await env.close()
+
+    asyncio.run(run())
