@@ -1,0 +1,2 @@
+{"prompt":[{"role":"user","content":"Assistant episode"}],"metadata":{"episode":{"engine":"screensim","task_id":"lost_phone_lockdown","config":{"observation":"relational"}}}}
+{"prompt":[{"role":"user","content":"Assistant episode"}],"metadata":{"episode":{"engine":"cooking","task_id":"b3_easy_nops_medium_map_2","config":{"observation":"text_state_map"}}}}

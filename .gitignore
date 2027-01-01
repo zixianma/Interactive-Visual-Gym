@@ -25,3 +25,6 @@ desktop.ini
 /leaderboard/feed.json
 /leaderboard/protocol.json
 /build/
+
+/interact-runs/
+/rl/interact-runs/

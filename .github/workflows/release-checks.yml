@@ -74,3 +74,13 @@ jobs:
         with:
           name: checks-${{ matrix.engine }}-${{ matrix.python }}
           path: release-checks.json
+
+  interact-rl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e cooksim -e screensim -e 'rl[dev]'
+      - run: python -m pytest -q rl/tests
