@@ -7,7 +7,7 @@ if (( $# == 0 )); then
 fi
 examples="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 exec "$@" \
-  --prompt-data "$examples/tasks.jsonl" --input-key prompt \
+  --prompt-data "${IVG_TASKS:-$examples/tasks.jsonl}" --input-key prompt \
   --custom-generate-function-path interact_env.slime_bridge.generate.generate \
   --custom-reward-post-process-path interact_env.slime_bridge.rewards.normalize \
   --custom-rollout-log-function-path interact_env.slime_bridge.metrics.log_rollout \
